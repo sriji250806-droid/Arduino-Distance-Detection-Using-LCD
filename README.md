@@ -1,5 +1,4 @@
-# Arduino-Distance-Detection-Using-LCD
-Distance detection system using Arduino , Ultrasonic sensor and LCD 
+
 # Smart Parking Assistant using Arduino Uno
 
 A real-time ultrasonic distance monitoring and parking alert system built using Arduino Uno, HC-SR04, a 16×2 LCD, and a piezo buzzer.
@@ -90,6 +89,12 @@ The program performs the following operations:
 7. Repeats the measurement cycle continuously.
 
 The LCD is interfaced using the `LiquidCrystal` library in 4-bit communication mode to reduce GPIO usage.
+
+
+
+##Stimulation Circuit
+https://www.tinkercad.com/things/aXaNjfmLp3n/editel?returnTo=%2Fdashboard&sharecode=yHNEZva--A9FA1wNjYrduM-lPCl6-eZPcHvjBpulq90
+
 
 ## Simulation
 
